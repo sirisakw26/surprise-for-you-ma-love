@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #ffd6e0, #fff0f5);
+  color: #5a2a3a;
+}
+
+/* โครงหน้า */
+.container {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 28px;
+  padding: 26px 22px;
+  text-align: center;
+}
+
+/* ข้อความ */
+h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ปุ่ม */
+button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 14px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: #ff5d8f;
+  color: white;
+  cursor: pointer;
+}
+
+/* รูป + วิดีโอ */
+.media {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 1s ease;
+}
+
+.media.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+img, video {
+  width: 50%;
+  margin: 16px 0;
+  border-radius: 20px;
+}
+
+/* popup */
+.popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.popup-box {
+  background: white;
+  padding: 25px;
+  width: 80%;
+  max-width: 300px;
+  border-radius: 26px;
+  text-align: center;
+  animation: pop 0.6s ease;
+}
+
+.cute-img {
+  width: 120px;
+  margin-bottom: 12px;
+}
+
+@keyframes pop {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+  
+}
